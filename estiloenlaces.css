@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(145, 145, 140);
+    font-family: arial;
+    font-size: 12pt;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+header{
+    width: 100%;
+    background-color: darkgray;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+nav ul{
+    list-style-type:none;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+nav ul a{
+    text-decoration: none;
+    color: #b20707;
+    font-family: Cambria;
+    font-size: 16pt;
+    padding: 8px 12px;
+    transition: background-color 0.3s;
+}
+
+nav ul a li i{
+    margin-right: 18px;
+}
+
+nav ul a:hover{
+    color: #051531;
+    font-weight: 800;
+    background-color: rgb(12, 174, 153);
+    border-radius: 10px;
+}
+
+
+header .submenu{
+padding: 15px;
+}
+
+.submenu ul{
+    list-style-type:none;
+    padding-left: 20px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.submenu ul a{
+    text-decoration: none;
+    color: #250202;
+    font-family: Cambria;
+    font-size: 16pt;
+    padding: 8px 12px;
+    transition: background-color 0.3s;
+}
+
+.submenu ul a:hover{
+    color: #0144fe;
+    font-weight: 800;
+    background-color: rgb(5, 5, 5);
+}
+
+.principal{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    background-color: rgb(48, 125, 167);
+    padding: 20px;
+}
+
+.principal > li{
+    position: relative;
+}
+
+.principal a{
+    color: black;
+    text-decoration: nonoe;
+    padding: 10px 15px;
+    display: block;
+}
+
+.secundario{
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #8dcce1;
+    display: none;
+    min-width: 180px;
+    border-radius: 10px;
+}
+
+.secundario a{
+    padding: 10px 15px;
+    color: #0144fe;
+}
+
+.principal li:hover .secundario{
+    display: block;
+}
+
+
+.sobremi{
+    width: 100%;
+    height: 100vh;
+    background-color: aqua;
+    background-size: cover;
+    background-position: center;
+    scroll-margin-top: 220px;
+    overflow: hidden;
+    
+
+}
+
+.video01{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.trabajos{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(114, 4, 194);
+}
+
+.contacto{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(234, 255, 0);
+}
+
+.blog{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(255, 0, 85);
+}
+
+footer{
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    
+}
+footer h2{
+    color: antiquewhite;
+    text-align: center;
+}
+
+footer h3{
+
+     color: aquamarine;
+    text-align: center;
+}
+
+.redes{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    padding: 10px;
+}
+
+.redes a{
+    text-decoration: none;
+    color: white;
+}
+.redes a:hover{
+    color: aqua;
+}
